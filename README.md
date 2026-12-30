@@ -165,6 +165,18 @@ Firecrawl uses bearer token authentication. Set `FIRECRAWL_BEARER_AUTH` in Apify
 3. **20 tools** — Covering scrape, crawl, search, extract, and utilities
 4. **PPE ready** — Per-tool pricing via Apify PAY_PER_EVENT model
 
+## Comparison
+
+Live-read December 30, 2026 from each project's README, repo, and Apify Store page. The Apify Store search for "firecrawl mcp" returns this actor first; the field is the official server and a handful of crawlers branded around Firecrawl.
+
+| | [red.cars/firecrawl-mcp](https://apify.com/red.cars/firecrawl-mcp) | [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | [alizarin_refrigerator-owner/firecrawl-website-crawler](https://apify.com/alizarin_refrigerator-owner/firecrawl-website-crawler) | [vimplement/website-to-llm-markdown-rag-crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) |
+|---|---|---|---|---|
+| What it is | Hosted Firecrawl-style MCP actor on Apify: 20 tools covering scrape, crawl, search, extract, and utilities | Firecrawl's official MCP server: web search, scrape, crawl, map, extract, browser actions, page monitoring, and the Alexandria data library | Third-party Firecrawl-branded website crawler on the Apify Store: crawls sites to Markdown | Website-to-Markdown crawler branded as a Firecrawl alternative, MCP-enabled |
+| Access | Hosted on Apify (standby) or the Apify MCP gateway; also batch mode through actor input | Self-hosted or Firecrawl cloud; SSE support | Apify-hosted actor | Apify-hosted actor |
+| API key | None required: Bearer token auth via environment variable | One Firecrawl account (OAuth or API key) | Not stated on the listing | Not stated on the listing |
+| Maintenance | Maintained (32 builds, 60 runs) | Official repo, 8,169 GitHub stars, pushed Dec 2026 | 1,660 lifetime runs, 3 monthly users, no rating | 43 lifetime runs, 0 monthly users |
+| Price | PPE per tool: scrape $0.10 and per-tool pricing, no monthly commitment | Free server; Firecrawl usage bills on your Firecrawl account in credits | Price not listed in the Store API | Listed at $2/1k in its store title |
+
 ## GitHub Topics
 
 `firecrawl` `web-scraping` `ai-agents` `no-api-key-required` `mcp` `apify`
